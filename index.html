@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZenChain </title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/web3@1.10.0/dist/web3.min.js"></script>
+</head>
+<body>
+  <!-- Top-left Social Links -->
+  <div class="top-left-links">
+    <a href="https://discord.com/invite/zenchain" target="_blank">Discord</a>
+    <a href="https://x.com/zen_chain" target="_blank">X</a>
+    <a href="https://github.com/zenchain-protocol" target="_blank">GitHub</a>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <h1>ZenChain </h1>
+    <p>Send ZTC to any wallet easily and with low fees.</p>
+    <button id="connectBtn" class="btn btn-connect">Connect Wallet</button>
+    <p id="walletAddress" class="mt-2"></p>
+    <p id="balance" class="mt-1"></p>
+  </header>
+
+  <!-- Main Container -->
+  <main class="container">
+    <!-- Transaction Form -->
+    <div class="transaction-form text-center">
+      <input type="text" id="recipient" placeholder="Recipient Address">
+
+      <div class="amount-wrapper">
+        <input type="text" id="amount" placeholder="Amount">
+        <span class="currency-label">ZTC</span>
+      </div>
+
+      <button id="sendBtn" class="btn btn-custom">Send</button>
+      <p id="status"></p>
+    </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<section class="transactions-section mt-5">
+  <h3>Your Transactions</h3>
+  <div id="transactionsContainer" class="transactions-grid">
+    <!-- المعاملات ستظهر هنا ديناميكيًا -->
+  </div>
+</section>

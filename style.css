@@ -1,0 +1,185 @@
+/* Body and Background */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+  background-color: #4B0082; /* بنفسجي داكن */
+}
+
+/* Top-left social links */
+.top-left-links {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  z-index: 20;
+  display: flex;
+  gap: 15px;
+}
+
+.top-left-links a {
+  color: #ff3333; /* أحمر */
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.top-left-links a:hover {
+  color: #fff;
+  text-shadow: 0 0 5px #ff3333;
+}
+
+/* Header */
+.site-header {
+  text-align: center;
+  padding: 40px 20px 30px 20px;
+  background-color: rgba(75,0,130,0.85);
+}
+
+.site-header h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  color: #ffccff;
+  text-shadow: 1px 1px 8px #000;
+}
+
+.site-header p {
+  font-size: 1.2rem;
+  color: #e0ccff;
+  margin-bottom: 15px;
+}
+
+/* Connect Wallet Button */
+.btn-connect {
+  background-color: #8a2be2; /* بنفسجي أفتح */
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-connect:hover {
+  background-color: #5a00b3;
+}
+
+/* Main Container */
+.container {
+  max-width: 900px;
+  margin: 30px auto 60px auto;
+  padding: 30px;
+  border-radius: 15px;
+  background-color: rgba(75,0,130,0.85);
+}
+
+/* Transaction Form */
+.transaction-form input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background-color: #2e0032;
+  color: #fff;
+  font-size: 16px;
+}
+
+.amount-wrapper {
+  position: relative;
+  max-width: 400px;
+  margin: 10px auto;
+}
+
+.amount-wrapper input {
+  padding: 10px 50px 10px 10px;
+}
+
+.amount-wrapper .currency-label {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  transform: translateY(-50%);
+  color: #ffccff;
+  font-weight: bold;
+  pointer-events: none;
+}
+
+/* Send Transaction Button */
+.transaction-form .btn-custom {
+  display: inline-block;
+  width: 220px;
+  background-color: #1e90ff; /* أزرق */
+  color: #fff;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 10px 0;
+  cursor: pointer;
+  margin: 0 auto;
+  border: none;
+}
+
+.transaction-form .btn-custom:hover {
+  background-color: #0056b3;
+}
+
+/* Status */
+#status {
+  margin-top: 10px;
+  color: #ffccff;
+  font-weight: bold;
+}
+
+/* Pins grid */
+.pins-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.pin-card {
+  background-color: #2e0032;
+  padding: 15px;
+  border-radius: 12px;
+  color: #ffccff;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.pin-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ffccff;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .site-header h1 {
+    font-size: 2rem;
+  }
+
+  #connectBtn, #sendBtn {
+    width: 100%;
+  }
+}
+.transactions-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.transaction-card {
+  background-color: #2e0032;
+  padding: 12px;
+  border-radius: 10px;
+  color: #00ff00;
+  font-size: 14px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.transaction-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 10px #00ff00;
+}
